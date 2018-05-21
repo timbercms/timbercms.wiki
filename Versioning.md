@@ -6,7 +6,7 @@ We do not currently have a release schedule, but such a thing could prove useful
 
 
 ## Typical Release Example
-A typical release will look like the following: 1.2.3
+A typical release will look like the following: **1.2.3**
 
 
 ## Major Releases
