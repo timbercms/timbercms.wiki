@@ -1,7 +1,7 @@
 Bulletin versioning follows the standard software versioning practice of Major.Minor.Maintenance
 Below details what we define as Major, Minor and Maintenance releases.
 
-# Release Schedule
+## Release Schedule
 We do not currently have a release schedule, but such a thing could prove useful.
 
 ## Typical Release Example
