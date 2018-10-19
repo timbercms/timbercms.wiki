@@ -1,4 +1,4 @@
-Bulletin versioning follows the standard software versioning practice of Major.Minor.Maintenance
+Timber CMS versioning follows the standard software versioning practice of Major.Minor.Maintenance
 Below details what we define as Major, Minor and Maintenance releases.
 
 ## Release Schedule
