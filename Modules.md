@@ -4,7 +4,7 @@ Components - Modules
 Modules are snippets of code to display on the front end, they can be placed within any defined section within the template.
 
 ## Defining custom modules
-Described is the basic files that make up a module within Bulletin
+Described is the basic files that make up a module within Timber CMS
 
 Create a directory from the root modules folder, within should be the following files:
 
